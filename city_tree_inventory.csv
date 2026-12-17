@@ -1,0 +1,15 @@
+label,dimension,value,count
+Portland ash,total,ALL,9716
+Portland ash,species,ash,4970
+Portland ash,species,narrowleaf ash,1617
+Portland ash,species,green ash,1054
+Portland ash,species,golden desert ash,656
+Portland ash,species,white ash,428
+Portland ash,species,flowering ash,378
+Portland ash,species,European ash,361
+Portland ash,species,Oregon ash,252
+Portland ash,Condition,Good,5125
+Portland ash,Condition,Fair,3670
+Portland ash,Condition,Poor,822
+Portland ash,Condition,Excellent,90
+Portland ash,Condition,(null),9
